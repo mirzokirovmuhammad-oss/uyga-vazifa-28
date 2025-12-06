@@ -1,0 +1,186 @@
+.ota {
+    display: flex;
+    justify-content: space-between;
+    background-color: black;
+    color: white;
+}
+
+.box {
+    display: flex;
+    gap: 50px;
+    margin-right: 200px;
+    margin-top: 20px;
+}
+
+input {
+    height: 30px;
+    margin-right: 50px;
+    margin-top: 30px;
+}
+
+.box1 {
+    width: 100%;
+}
+
+.box2 {
+    top: 120px;
+    position: absolute;
+    color: white;
+    margin-left: 100px;
+}
+.box3{
+    position: absolute;
+    color: white;
+    background-color: #76B900;
+    height: 55px;
+    top: 310px;
+    left: 80px;
+    width: 109px;
+}
+.main__h1{
+    text-align: center;
+}
+.main__ota{
+    display: flex;
+    gap: 70px;
+}
+.box4{
+    text-align: center;
+}
+.box5{
+    display: flex;
+    margin-left: 90px;
+}
+.box6{
+    
+}
+.box7{
+    
+}
+.box8{
+    margin-left: 40px;
+    text-align: center;
+}
+.box9{
+    display: flex;
+    margin-left: 90px;
+
+}
+.box10{
+   text-align: center;
+}
+.box11{
+   
+}
+.box12{
+    display: flex;
+    margin-left: 90px;
+}
+.box13{
+   text-align: center;
+}
+.box14{
+    
+}
+.box15{
+    display: flex;
+    margin-left: 90px;
+}
+.main2__h1{
+    text-align: center;
+}
+.otaa{
+    display: flex;
+    gap: 80px;
+}
+.box16{
+    
+
+}
+.box17{
+    text-align: center;
+}
+.box18{
+    display: flex;
+   margin-left: 90px;
+}
+.box19{
+    text-align: center;
+}
+.box20{
+  
+}
+.tex{
+    display: flex;
+    margin-left: 90px;
+}
+.tex1{
+    text-align: center;
+}
+.tex2{
+    display: flex;
+    margin-left: 90px;
+}
+.tex3{
+    text-align: center;
+}
+.tex4{
+    display: flex;
+    margin-left: 90px;
+}
+.main3__h1{
+    text-align: center;
+}
+.ota1{
+    display: flex;
+    gap: 80px;
+}
+.tex5{
+    text-align: center;
+}
+.tex6{
+    display: flex;
+    margin-left: 90px;
+}
+.tex7{
+    text-align: center;
+}
+.tex8{
+    display: flex;
+    margin-left: 90px;
+}
+.tex9{
+    text-align: center;
+}
+.tex10{
+    display: flex;
+    margin-left: 90px;
+}
+.tex11{
+    text-align: center;
+}
+.tex12{
+    display: flex;
+    margin-left: 90px;
+}
+.ota2{
+    display: flex;
+    gap: 100px;
+    margin-top: 90px;
+}
+.tex13{
+    margin-left: 100px;
+}
+.main4__h1{
+    color: #67B900;
+}
+.tex14{
+    width: 200px;
+    height: 50px;
+    background-color: #76B900;
+}
+footer{
+    margin-top: 100px;
+    display: flex;
+    gap: 1200px;
+}
